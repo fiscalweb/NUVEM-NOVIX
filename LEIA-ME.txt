@@ -1,0 +1,19 @@
+NOVIX IA — ARQUIVOS PARA GITHUB PAGES
+
+O que vem neste pacote:
+- index.html: página inicial do Novix IA.
+
+COMO PUBLICAR PELO CELULAR (GitHub no Chrome):
+1. Extraia este arquivo ZIP no celular.
+2. Abra o repositório que você criou para o Novix IA.
+3. Entre em "Adicionar arquivo" e escolha "Enviar arquivos".
+4. Envie o arquivo index.html para a pasta principal do repositório (não coloque dentro de outra pasta).
+5. Confirme em "Efetuar alterações" / "Commit changes".
+6. Nas configurações do repositório, abra "Pages".
+7. Em "Build and deployment", escolha a publicação pela branch principal (por exemplo, principal ou main) e a pasta /(root).
+8. Salve e aguarde o endereço do site aparecer na página do GitHub Pages.
+
+IMPORTANTE:
+Este Novix IA é uma página de acesso ao ChatGPT. O botão abre https://chatgpt.com/ em outra página.
+Ele NÃO incorpora o ChatGPT dentro do site, não cria uma IA própria e não usa a API da OpenAI.
+O visitante poderá precisar entrar na própria conta do ChatGPT. O uso e os recursos dependem das regras da OpenAI.

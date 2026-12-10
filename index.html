@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100d25">
+  <title>Novix IA — Seu espaço inteligente</title>
+  <style>
+    :root{--bg:#0c0a1b;--panel:#17132e;--panel2:#211b40;--purple:#9b7bff;--pink:#e879f9;--text:#f7f4ff;--muted:#aaa3c6;--line:rgba(255,255,255,.11)}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 50% -15%,#453078 0%,transparent 48%),linear-gradient(145deg,#0b0919,#15102b 60%,#0d0b1c)}
+    .wrap{width:min(1050px,100%);margin:auto;padding:22px}
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0 34px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.12em}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#a78bfa,#d946ef);box-shadow:0 8px 30px #9b7bff55;font-size:22px;color:#fff}
+    .brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.18em;font-weight:600;margin-top:3px}
+    .toplink{color:#d8ceff;text-decoration:none;border:1px solid var(--line);padding:10px 15px;border-radius:999px;font-size:13px}
+    main{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center;padding:34px 0 55px}
+    .eyebrow{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border:1px solid #9b7bff55;border-radius:99px;background:#9b7bff16;color:#d9ceff;font-size:12px;font-weight:700;letter-spacing:.08em}
+    h1{font-size:clamp(42px,7vw,70px);line-height:1.02;letter-spacing:-.055em;margin:22px 0 18px} h1 span{background:linear-gradient(90deg,#c4b5fd,#f0abfc);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:17px;line-height:1.75;color:var(--muted);max-width:510px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 21px;border-radius:14px;text-decoration:none;font-weight:800;transition:.2s}
+    .btn.primary{color:white;background:linear-gradient(110deg,#8b5cf6,#c026d3);box-shadow:0 12px 32px #8b5cf644}.btn.primary:hover{transform:translateY(-2px);filter:brightness(1.1)}
+    .btn.secondary{color:#e5ddff;border:1px solid var(--line);background:#ffffff08}
+    .note{font-size:12px;color:#8f88aa;margin-top:15px;line-height:1.6}
+    .visual{position:relative;min-height:370px;display:grid;place-items:center}
+    .orb{width:min(310px,75vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 28%,#f0abfc,#a78bfa 28%,#6d28d9 58%,#24104d 76%);box-shadow:0 0 70px #9b7bff55, inset -18px -24px 50px #160d35;display:grid;place-items:center;position:relative}
+    .orb:before,.orb:after{content:"";position:absolute;border:1px solid #d8caff66;border-radius:50%;inset:-24px;transform:rotate(-25deg) scaleY(.38)}.orb:after{inset:-48px;transform:rotate(28deg) scaleY(.32);border-color:#e879f966}
+    .spark{font-size:100px;text-shadow:0 8px 30px #2a145c}
+    .float{position:absolute;background:#211b40dd;border:1px solid var(--line);border-radius:15px;padding:12px 15px;box-shadow:0 15px 40px #0005;color:#e9e2ff;font-size:13px;backdrop-filter:blur(12px)}
+    .f1{top:35px;left:0}.f2{right:0;bottom:42px}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:4px 0 34px}
+    .feature{background:linear-gradient(145deg,#ffffff0c,#ffffff04);border:1px solid var(--line);border-radius:18px;padding:19px}
+    .feature b{display:block;margin:9px 0 6px}.feature p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}.ico{font-size:22px}
+    footer{border-top:1px solid var(--line);padding:22px 0 10px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8982a5;font-size:12px}
+    @media(max-width:760px){.wrap{padding:17px}header{padding-bottom:18px}.toplink{font-size:11px;padding:9px 11px}main{grid-template-columns:1fr;padding:25px 0 35px;gap:8px}.visual{min-height:300px;grid-row:1}.orb{width:220px}.spark{font-size:75px}.f1{left:2px;top:18px}.f2{right:0;bottom:18px}h1{font-size:48px}.lead{font-size:15px}.features{grid-template-columns:1fr}.feature{display:flex;gap:13px;align-items:flex-start}.feature .ico{min-width:27px}.feature b{margin:0 0 5px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand"><div class="logo">✦</div><div>NOVIX<small>ÁREA DE TRABALHO</small></div></div>
+    <a class="toplink" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Abrir ChatGPT ↗</a>
+  </header>
+  <main>
+    <section>
+      <div class="eyebrow">✧ INTELIGÊNCIA AO SEU ALCANCE</div>
+      <h1>Conhecimento<br>que <span>abre caminhos.</span></h1>
+      <p class="lead">Boas ideias começam com uma pergunta. Entre no ChatGPT por meio do Novix IA e use uma inteligência artificial para conversar, aprender, criar e explorar possibilidades.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">✦ Conversar com o ChatGPT <span>↗</span></a>
+        <a class="btn secondary" href="https://help.openai.com/pt-br" target="_blank" rel="noopener noreferrer">Central de ajuda</a>
+      </div>
+      <p class="note">Ao clicar, você será direcionado ao site oficial do ChatGPT. O acesso e os recursos disponíveis dependem da sua conta e das condições da OpenAI.</p>
+    </section>
+    <section class="visual" aria-label="Ilustração abstrata de inteligência artificial">
+      <div class="float f1">✧ Ideias e criatividade</div>
+      <div class="orb"><div class="spark">✦</div></div>
+      <div class="float f2">◎ Aprender • Criar • Descobrir</div>
+    </section>
+  </main>
+  <section class="features">
+    <article class="feature"><div class="ico">💬</div><div><b>Converse</b><p>Faça perguntas e explore assuntos de seu interesse.</p></div></article>
+    <article class="feature"><div class="ico">✍️</div><div><b>Crie</b><p>Encontre inspiração para textos, ideias e projetos.</p></div></article>
+    <article class="feature"><div class="ico">🚀</div><div><b>Aprenda</b><p>Peça explicações e descubra novas possibilidades.</p></div></article>
+  </section>
+  <footer><span>© 2026 Novix IA</span><span>Uma experiência Novix • Acesso ao ChatGPT</span></footer>
+</div>
+</body>
+</html>
